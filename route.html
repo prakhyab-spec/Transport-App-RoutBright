@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RouteBright - Route Details</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="route-page">
+
+    <header class="route-header">
+        <a href="home.html" class="back-button">← Back</a>
+        <h2>RouteBright</h2>
+    </header>
+
+    <main class="route-container">
+
+        <h1>Your Journey</h1>
+        <p class="route-subtitle">Here are the details of your selected route.</p>
+
+        <!-- Journey overview -->
+        <section class="route-card">
+
+            <p class="small-heading">SELECTED ROUTE</p>
+
+            <div class="journey-cities">
+                <div>
+                    <h2>Hyderabad</h2>
+                    <p>Departure</p>
+                </div>
+
+                <div class="journey-arrow">→</div>
+
+                <div>
+                    <h2>Mumbai</h2>
+                    <p>Destination</p>
+                </div>
+            </div>
+
+            <div class="route-divider"></div>
+
+            <div class="journey-info">
+                <div>
+                    <p>Departure</p>
+                    <strong>06:30 AM</strong>
+                </div>
+
+                <div>
+                    <p>Arrival</p>
+                    <strong>08:30 PM</strong>
+                </div>
+
+                <div>
+                    <p>Duration</p>
+                    <strong>14 Hours</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Passenger information -->
+        <section class="route-card">
+
+            <h2>Passenger Information</h2>
+
+            <div class="crowd-info">
+                <div>
+                    <p>Current crowd level</p>
+                    <strong class="high-crowd">High Crowd</strong>
+                </div>
+
+                <div class="passenger-count">
+                    <strong>42 / 50</strong>
+                    <p>Passengers</p>
+                </div>
+            </div>
+
+            <div class="passenger-bar">
+                <div class="passenger-progress"></div>
+            </div>
+
+            <p class="info-note">This bus is currently close to full capacity.</p>
+
+        </section>
+
+        <!-- Journey stops -->
+        <section class="route-card">
+
+            <h2>Journey Timeline</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div>
+                        <strong>Hyderabad</strong>
+                        <p>06:30 AM · Departure</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div>
+                        <strong>Pune</strong>
+                        <p>12:00 PM · Stop</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div>
+                        <strong>Nashik</strong>
+                        <p>04:00 PM · Stop</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-dot final-dot"></span>
+                    <div>
+                        <strong>Mumbai</strong>
+                        <p>08:30 PM · Arrival</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Travel alert -->
+        <section class="route-alert">
+            <h3>⚠ Travel Update</h3>
+            <p>Check for possible delays before departure. Journey information shown here is sample data.</p>
+        </section>
+
+        <!-- Ticket information -->
+        <section class="route-card ticket-card">
+
+            <div>
+                <p>Estimated Ticket Price</p>
+                <h2>₹850</h2>
+            </div>
+
+            <button class="book-button" onclick="bookTicket()">
+                Book Ticket →
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

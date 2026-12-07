@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RouteBright</title>
+
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+        <button onclick="setLocation()">Set Location</button>
+        <button onclick="searchRoute()">Search Route</button>
+        <button onclick="bookRoute()">Book Route</button>
+    </nav>
+
+
+    <!-- Main Heading -->
+
+    <header>
+        <h1>RouteBright</h1>
+    </header>
+
+
+    <!-- Popular Routes -->
+
+    <main>
+
+        <h2>Popular Bus Routes</h2>
+
+        <div class="route-container">
+
+            <div class="route-card">
+                <h3>Miyapur-Malakpet</h3>
+                <p class="crowd high">High Crowd</p>
+
+               <button onclick="window.location.href='route.html'">
+    Route Details
+</button>
+
+                <button onclick="bookRoute('Miyapur-Malakpet')">
+                    Book Route
+                </button>
+            </div>
+
+
+            <div class="route-card">
+                <h3>Uppal-HITEC</h3>
+                <p class="crowd moderate">Moderate Crowd</p>
+
+               <button onclick="window.location.href='route.html'">
+    Route Details
+</button>
+
+                <button onclick="bookRoute('Uppal-HITEC')">
+                    Book Route
+                </button>
+            </div>
+
+
+            <div class="route-card">
+                <h3>Nagole-Kukatpally</h3>
+                <p class="crowd moderate">Moderate Crowd</p>
+
+                <button onclick="window.location.href='route.html'">
+    Route Details
+</button>
+
+                <button onclick="bookRoute('Nagole-Kukatpally')">
+                    Book Route
+                </button>
+            </div>
+
+
+            <div class="route-card">
+                <h3>Kukatpally-Jubilee</h3>
+                <p class="crowd low">Low Crowd</p>
+
+                <button onclick="viewDetails('Kukatpally-Jubilee')">
+                    Route Details
+                </button>
+
+                <button onclick="bookRoute('Kukatpally-Jubilee')">
+                    Book Route
+                </button>
+            </div>
+
+
+            <div class="route-card">
+                <h3>LB Nagar-Banjara Hills</h3>
+                <p class="crowd low">Low Crowd</p>
+
+                <button onclick="viewDetails('LB Nagar-Banjara Hills')">
+                    Route Details
+                </button>
+
+                <button onclick="bookRoute('LB Nagar-Banjara Hills')">
+                    Book Route
+                </button>
+            </div>
+
+
+            <div class="route-card">
+                <h3>Ameerpet-Charminar</h3>
+                <p class="crowd high">High Crowd</p>
+
+                <button onclick="viewDetails('Ameerpet-Charminar')">
+                    Route Details
+                </button>
+
+                <button onclick="bookRoute('Ameerpet-Charminar')">
+                    Book Route
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="home.js"></script>
+
+</body>
+</html>

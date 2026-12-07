@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RouteBright</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Welcome heading -->
+        <header>
+            <h1>RouteBright</h1>
+            <p>Your route. Your time. Your journey.</p>
+            <small>Plan your journey smarter.</small>
+        </header>
+
+
+        <!-- Sign In -->
+        <section class="card">
+
+            <h2>Sign In</h2>
+            <p>Access your booking dashboard and active tickets</p>
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="name@example.com" required>
+
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+
+                <button type="submit">Log In</button>
+
+            </form>
+
+            <a href="#" id="forgot">Forgot password?</a>
+
+            <hr>
+
+            <p>New to RouteBright? <b>Create an account below</b></p>
+
+        </section>
+
+
+        <!-- Create Account -->
+        <section class="card">
+
+            <h2>Create Account</h2>
+            <p>Join RouteBright to save routes and book instant travel</p>
+
+            <form id="signupForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+
+                <label>Email Address</label>
+                <input type="email" id="newEmail" placeholder="name@example.com" required>
+
+                <label>Password</label>
+                <input type="password" id="newPassword" placeholder="Minimum 8 characters" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Enter password again" required>
+
+                <button type="submit">Sign Up</button>
+
+            </form>
+
+            <p id="signupMessage"></p>
+
+        </section>
+
+
+        <!-- Set Location -->
+        <section class="card">
+
+            <h2>📍 Set Your Location</h2>
+            <p>Set your location to find nearby routes and stations</p>
+
+            <button id="currentLocation">➤ Use Current Location</button>
+
+            <button id="manualLocation">✎ Enter Location Manually</button>
+
+            <p id="locationMessage"></p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<button onclick="login()">Sign In</button>
+
+<button onclick="createAccount()">Create Account</button>

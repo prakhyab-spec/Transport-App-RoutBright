@@ -1,0 +1,406 @@
+/* General page */
+
+body {
+    background-color: #FFFEF6;
+    color: #392B22;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+/* Main container */
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    margin: auto;
+    padding: 15px;
+}
+
+
+/* Welcome heading */
+
+header {
+    text-align: center;
+    padding: 25px 0;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 11px;
+}
+
+header small {
+    color: #988875;
+}
+
+
+/* Information cards */
+
+.card {
+    background-color: #FFF5BC;
+    border: 1px solid #EBDD9B;
+    border-radius: 22px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 11px;
+    color: #796D5C;
+}
+
+
+/* Input fields */
+
+label {
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 13px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #E8DDAF;
+    border-radius: 20px;
+    background-color: #FFFEF7;
+    box-sizing: border-box;
+}
+
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 13px;
+    border: 1.5px solid #49392C;
+    border-radius: 25px;
+    background-color: transparent;
+    color: #392B22;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #F5EAA8;
+}
+
+
+/* Other links */
+
+a {
+    display: block;
+    text-align: center;
+    color: #887963;
+    font-size: 10px;
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #E9DFAE;
+    margin-top: 15px;
+}
+
+
+/* Small screens */
+
+@media (max-width: 400px) {
+    .container {
+        width: 92%;
+        padding: 10px;
+    }
+}
+
+
+
+/* ================================
+   ROUTE DETAILS PAGE
+================================ */
+
+.route-page {
+    background-color: #FFFEF6;
+    font-family: 'Poppins', sans-serif;
+    color: #252525;
+    margin: 0;
+}
+
+.route-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 7%;
+    border-bottom: 1px solid #F0E6AE;
+}
+
+.route-header h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+}
+
+.back-button {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.route-container {
+    width: 88%;
+    max-width: 520px;
+    margin: 30px auto;
+}
+
+.route-container h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.route-subtitle {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.route-card {
+    background-color: #FFF5BC;
+    border: 1px solid #F0E5A0;
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.route-card h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #777;
+    font-weight: 600;
+}
+
+.journey-cities {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.journey-cities h2 {
+    font-size: 17px;
+    margin-bottom: 3px;
+}
+
+.journey-cities p,
+.journey-info p {
+    font-size: 11px;
+    color: #777;
+    margin-top: 4px;
+}
+
+.journey-arrow {
+    font-size: 24px;
+    color: #A88A28;
+}
+
+.route-divider {
+    border-top: 1px solid #E6DCA3;
+    margin: 18px 0;
+}
+
+.journey-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.journey-info strong {
+    font-size: 12px;
+}
+
+.crowd-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.crowd-info p {
+    font-size: 11px;
+    color: #777;
+}
+
+.high-crowd {
+    color: #B64B37;
+    font-size: 14px;
+}
+
+.passenger-count {
+    text-align: right;
+}
+
+.passenger-count strong {
+    font-size: 17px;
+}
+
+.passenger-bar {
+    height: 9px;
+    background: #E6DCA3;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.passenger-progress {
+    height: 100%;
+    width: 84%;
+    background: #C77B55;
+    border-radius: 20px;
+}
+
+.info-note {
+    font-size: 10px;
+    color: #777;
+    margin-top: 10px;
+}
+
+.timeline {
+    margin-top: 22px;
+    padding-left: 5px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 15px;
+    min-height: 65px;
+    position: relative;
+}
+
+.timeline-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 13px;
+    height: 55px;
+    border-left: 2px dashed #C5A64D;
+}
+
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    background: #C5A64D;
+    border-radius: 50%;
+    margin-top: 3px;
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.final-dot {
+    background: #8B9B62;
+}
+
+.timeline-item strong {
+    font-size: 13px;
+}
+
+.timeline-item p {
+    font-size: 10px;
+    color: #777;
+    margin-top: 4px;
+}
+
+.route-alert {
+    background: #FFF0D8;
+    border: 1px solid #F0D5A5;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 18px;
+}
+
+.route-alert h3 {
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.route-alert p {
+    font-size: 11px;
+    color: #6F6252;
+    line-height: 1.6;
+}
+
+.ticket-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ticket-card p {
+    font-size: 11px;
+    color: #777;
+}
+
+.ticket-card h2 {
+    font-size: 25px;
+    margin-bottom: 0;
+}
+
+.book-button {
+    background: #E8D77C;
+    border: 1px solid #CBB75B;
+    border-radius: 12px;
+    padding: 13px 16px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.book-button:hover {
+    background: #DDC75D;
+}
+
+@media (max-width: 400px) {
+    .route-container {
+        width: 90%;
+    }
+
+    .route-card {
+        padding: 16px;
+    }
+
+    .journey-cities h2 {
+        font-size: 15px;
+    }
+
+    .journey-info strong {
+        font-size: 10px;
+    }
+
+    .book-button {
+        padding: 11px 12px;
+        font-size: 11px;
+    }
+}
